@@ -31,7 +31,7 @@ function initialize() {
     window.ym = queue;
   }
   window.ym(METRICA_ID, 'init', {
-    defer: true, ssr: true, webvisor: false, clickmap: false,
+    defer: true, ssr: true, webvisor: true, clickmap: true,
     trackLinks: false, accurateTrackBounce: true,
   });
   initialized = true;

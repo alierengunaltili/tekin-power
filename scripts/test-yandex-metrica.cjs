@@ -18,7 +18,7 @@ test('one init and hit for repeated mount; SPA navigation and back each counted 
  h.window.location=new URL('https://tekinpower.com/');h.api.trackMetricaPage();h.flush();
  assert.equal(h.calls().filter(c=>c[1]==='hit').length,3);assert.equal(h.scripts.length,1);
  assert.doesNotMatch(JSON.stringify(h.calls()),/secret|private|#contact/);
- const opts=h.calls()[0][2]; assert.equal(opts.webvisor,false);assert.equal(opts.defer,true);assert.equal(opts.trackLinks,false);
+ const opts=h.calls()[0][2]; assert.equal(opts.webvisor,true);assert.equal(opts.clickmap,true);assert.equal(opts.defer,true);assert.equal(opts.trackLinks,false);
 });
 test('local, preview and private pages do not load or record',()=>{
  for(const url of ['http://localhost:3000/','https://preview.vercel.app/','https://tekinpower.com/admin','https://tekinpower.com/admin/test','https://tekinpower.com/proje-takip','https://tekinpower.com/api/contact']) {

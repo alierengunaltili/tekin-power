@@ -198,7 +198,7 @@ const ContactSection = () => {
                     value={formData.name}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
+                    className="ym-disable-keys w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
                     placeholder="Adınız ve soyadınız"
                   />
                 </div>
@@ -213,7 +213,7 @@ const ContactSection = () => {
                     value={formData.email}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
+                    className="ym-disable-keys w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
                     placeholder="ornek@email.com"
                   />
                 </div>
@@ -231,7 +231,7 @@ const ContactSection = () => {
                     name="phone"
                     value={formData.phone}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
+                    className="ym-disable-keys w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
                     placeholder="+90 (5xx) xxx xx xx"
                   />
                 </div>
@@ -245,7 +245,7 @@ const ContactSection = () => {
                     name="company"
                     value={formData.company}
                     onChange={handleInputChange}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
+                    className="ym-disable-keys w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 placeholder:text-gray-400"
                     placeholder="Şirket adı"
                   />
                 </div>
@@ -285,7 +285,7 @@ const ContactSection = () => {
                   onChange={handleInputChange}
                   required
                   rows={5}
-                  className="w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 resize-vertical placeholder:text-gray-400"
+                  className="ym-disable-keys w-full px-4 py-3 rounded-xl border border-gray-800 text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 resize-vertical placeholder:text-gray-400"
                   placeholder="Projeniz hakkında detaylar, güç ihtiyacınız, beklentileriniz..."
                 />
               </div>

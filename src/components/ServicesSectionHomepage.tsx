@@ -139,8 +139,7 @@ const ServicesSection = () => {
                   </h3>
                   {service.id === 'pompa' ? (
                     <div className="mb-4">
-                      <p className="text-xs leading-5 text-gray-600">Eşdeğer güç ve performans sınıfında</p>
-                      <p className="mt-1 text-lg font-extrabold leading-6 text-blue-950">DÜNYANIN EN HAFİF POMPALARI</p>
+                      <p className="mt-1 text-lg font-extrabold leading-6 text-blue-950">DÜŞÜK ENERJİ İLE YÜKSEK VERİMLİ PERFORMANS</p>
                       <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
                         {pumps.map((pump) => (
                           <div key={pump.model} className="min-w-0 rounded-xl border border-sky-100 bg-sky-50 p-3">

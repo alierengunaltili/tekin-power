@@ -18,8 +18,8 @@ export default function PumpComparison({ afterTables }: { afterTables?: ReactNod
       <div className="mx-auto max-w-6xl">
         <header className="mb-8 max-w-4xl">
           <p className="text-sm font-bold uppercase tracking-widest text-sky-700">DewJet avantajları</p>
-          <h2 id="pompa-karsilastirma-baslik" className="mt-3 text-2xl font-bold leading-snug text-blue-950 sm:text-4xl sm:leading-tight">İddialıyız! Dünyadaki rakiplerimizden yaklaşık 30 kat daha hafifiz, 5 kat daha az enerji harcıyoruz.</h2>
-          <p className="mt-4 leading-7 text-slate-600">Endüstriyel pompa seçeneklerini güç, demaraj akımı ve ağırlık açısından karşılaştırın. DewJet modelleri mavi satırlarda öne çıkarılmıştır.</p>
+          <h2 id="pompa-karsilastirma-baslik" className="mt-3 text-2xl font-bold leading-snug text-blue-950 sm:text-4xl sm:leading-tight">Seçili pompa modelleriyle ağırlık ve enerji ihtiyacını karşılaştırın</h2>
+          <p className="mt-4 leading-7 text-slate-600">Bu karşılaştırma yalnızca aşağıdaki tablolarda yer alan seçili modelleri kapsar. Motor gücü, demaraj akımı ve ağırlık değerlerini birlikte inceleyin; uygulamanızın debi ve basınç ihtiyacına göre değerlendirin. DewJet modelleri mavi satırlarda gösterilmiştir.</p>
         </header>
 
         <div className="space-y-8">

@@ -10,8 +10,7 @@ export default function PumpProducts() {
           <div>
           <p className="text-sm font-semibold uppercase tracking-widest text-cyan-200">DewJet RIM Drive • Elektrikli su pompası</p>
           <h2 id="pompa-one-cikanlar" className="mt-5 scroll-mt-40 max-w-2xl text-3xl font-bold leading-tight sm:text-4xl xl:text-5xl">
-            <span className="mb-3 block text-base font-medium leading-6 tracking-normal text-blue-100 sm:text-xl">Eşdeğer güç ve performans sınıfında</span>
-            DÜNYANIN<br className="hidden sm:block" /> EN HAFİF POMPASI
+            DÜŞÜK ENERJİ İLE YÜKSEK VERİMLİ PERFORMANS
           </h2>
           <p className="mt-5 max-w-xl text-base leading-7 text-blue-100">RIM Drive tasarımı, yüksek debiyi kompakt bir elektrikli pompa gövdesinde buluşturur. Her iki model de demaraj gerektirmez ve mevcut güce göre su pompalar.</p>
           </div>

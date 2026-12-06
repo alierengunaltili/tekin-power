@@ -9,7 +9,11 @@ import AdaptiveVideo from "@/components/AdaptiveVideo";
 import MotorHeroPresentation from "@/components/MotorHeroPresentation";
 import DredgingHeroPresentation from "@/components/DredgingHeroPresentation";
 
-const heroCategories = solutions.map((solution) => solution.id === 'deniz-gol'
+// Feature the pump first in the banner; keep the shared service-card order.
+const heroCategories = [
+  ...solutions.filter((solution) => solution.id === 'pompa'),
+  ...solutions.filter((solution) => solution.id !== 'pompa'),
+].map((solution) => solution.id === 'deniz-gol'
   ? { ...solution, video: null, presentation: 'dredging-scene' as const, videoFit: 'contain' as const }
   : solution);
 

@@ -31,7 +31,10 @@ export default function SolutionInfoPage({ content, children, featuredContent, h
               <Link href="/" className="hover:underline">Ana Sayfa</Link><span aria-hidden="true">/</span>
               <Link href="/hizmetlerimiz" className="hover:underline">Hizmetlerimiz</Link>
             </nav>
-            <h1 className="max-w-4xl text-3xl font-bold leading-tight sm:text-5xl lg:text-6xl">{content.title}</h1>
+            <h1 className={content.heroSubtitle ? 'max-w-4xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl' : 'max-w-4xl text-3xl font-bold leading-tight sm:text-5xl lg:text-6xl'}>{content.title}</h1>
+            {content.heroSubtitle && (
+              <p className="mt-6 max-w-2xl text-lg font-semibold leading-relaxed text-blue-100 sm:mt-8 sm:text-2xl sm:leading-relaxed lg:text-[28px]">{content.heroSubtitle}</p>
+            )}
             <a href="#bilgi-talebi" className="mt-8 inline-flex rounded-xl border border-white/30 px-6 py-3 font-semibold transition-colors hover:bg-white/10">Projeniz için bilgi alın</a>
           </div>
         </header>

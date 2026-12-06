@@ -156,6 +156,23 @@ const ServicesSection = () => {
                     </p>
                   )}
                   
+                  {service.id === 'enerji-depolama' && (
+                    <div className="mb-5 space-y-4">
+                      <div className="grid gap-3 sm:grid-cols-2">
+                        <Link href="/lifepo4" className="rounded-xl border border-purple-100 bg-purple-50/70 p-4 transition-colors hover:bg-purple-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-600">
+                          <h4 className="text-sm font-bold text-purple-950">LiFePO4 bataryalar</h4>
+                          <p className="mt-2 text-sm leading-6 text-slate-600">Tüketiminize ve hedef çalışma sürenize uygun batarya seçenekleri.</p>
+                          <span className="mt-3 inline-block text-xs font-semibold text-purple-700">Bataryaları inceleyin <span aria-hidden="true">↗</span></span>
+                        </Link>
+                        <Link href="/hizmetlerimiz/enerji-depolama#solar-depolama" className="rounded-xl border border-purple-100 bg-purple-50/70 p-4 transition-colors hover:bg-purple-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-600">
+                          <h4 className="text-sm font-bold text-purple-950">Birlikte çalışan sistemler</h4>
+                          <p className="mt-2 text-sm leading-6 text-slate-600">İnverter, BMS ve şarj altyapısıyla birlikte planlanan enerji depolama.</p>
+                          <span className="mt-3 inline-block text-xs font-semibold text-purple-700">Sistem uyumunu inceleyin <span aria-hidden="true">↗</span></span>
+                        </Link>
+                      </div>
+                      <p className="text-xs leading-5 text-purple-900">Güneş enerjisi depolama · Yedek enerji · Kapasite planlaması</p>
+                    </div>
+                  )}
                   {/* CTA */}
                   <Link href={service.href} aria-label={`${service.productTitle} detaylarını incele`} className={`min-h-11 w-full bg-gradient-to-r ${service.gradient} text-white px-3 sm:px-4 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-medium hover:shadow-lg transition-all duration-300 hover:scale-105 text-xs sm:text-sm inline-flex items-center justify-center`}>
                     Detayları İncele
